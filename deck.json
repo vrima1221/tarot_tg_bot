@@ -1,0 +1,134 @@
+[
+  {
+    "id": 0,
+    "name": "The Fool",
+    "keywords": "new beginnings, spontaneity, trust",
+    "imageUrl": "./images/The_Fool.jpg"
+  },
+  {
+    "id": 1,
+    "name": "The Magician",
+    "keywords": "skill, intention, resourcefulness",
+    "imageUrl": "/images/The_Magician.jpg"
+  },
+  {
+    "id": 2,
+    "name": "The High Priestess",
+    "keywords": "intuition, inner knowledge, mystery",
+    "imageUrl": "/images/The_High_Priestess.jpg"
+  },
+  {
+    "id": 3,
+    "name": "The Empress",
+    "keywords": "nurturing, abundance, creativity",
+    "imageUrl": "/images/The_Empress.jpg"
+  },
+  {
+    "id": 4,
+    "name": "The Emperor",
+    "keywords": "authority, structure, stability",
+    "imageUrl": "/images/The_Emperor.jpg"
+  },
+  {
+    "id": 5,
+    "name": "The Hierophant",
+    "keywords": "tradition, guidance, learning",
+    "imageUrl": "/images/The_Hierophant.jpg"
+  },
+  {
+    "id": 6,
+    "name": "The Lovers",
+    "keywords": "relationships, choices, alignment",
+    "imageUrl": "/images/The_Lovers.jpg"
+  },
+  {
+    "id": 7,
+    "name": "The Chariot",
+    "keywords": "willpower, progress, control",
+    "imageUrl": "/images/The_Chariot.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Strength",
+    "keywords": "courage, patience, compassion",
+    "imageUrl": "/images/Strength.jpg"
+  },
+  {
+    "id": 9,
+    "name": "The Hermit",
+    "keywords": "introspection, solitude, guidance",
+    "imageUrl": "/images/The_Hermit.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Wheel of Fortune",
+    "keywords": "cycles, change, opportunity",
+    "imageUrl": "/images/Wheel_of_Fortune.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Justice",
+    "keywords": "balance, fairness, truth",
+    "imageUrl": "/images/Justice.jpg"
+  },
+  {
+    "id": 12,
+    "name": "The Hanged Man",
+    "keywords": "surrender, perspective, pause",
+    "imageUrl": "/images/The_Hanged_Man.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Death",
+    "keywords": "transformation, endings, renewal",
+    "imageUrl": "/images/Death.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Temperance",
+    "keywords": "balance, moderation, healing",
+    "imageUrl": "/images/Temperance.jpg"
+  },
+  {
+    "id": 15,
+    "name": "The Devil",
+    "keywords": "attachment, temptation, shadow work",
+    "imageUrl": "/images/The_Devil.jpg"
+  },
+  {
+    "id": 16,
+    "name": "The Tower",
+    "keywords": "sudden change, revelation, breakdown",
+    "imageUrl": "/images/The_Tower.jpg"
+  },
+  {
+    "id": 17,
+    "name": "The Star",
+    "keywords": "hope, inspiration, healing",
+    "imageUrl": "/images/The_Star.jpg"
+  },
+  {
+    "id": 18,
+    "name": "The Moon",
+    "keywords": "uncertainty, intuition, subconscious",
+    "imageUrl": "/images/The_Moon.jpg"
+  },
+  {
+    "id": 19,
+    "name": "The Sun",
+    "keywords": "joy, clarity, success",
+    "imageUrl": "/images/The_Sun.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Judgement",
+    "keywords": "rebirth, calling, evaluation",
+    "imageUrl": "/images/Judgement.jpg"
+  },
+  {
+    "id": 21,
+    "name": "The World",
+    "keywords": "completion, fulfillment, integration",
+    "imageUrl": "/images/The_World.jpg"
+  }
+]
