@@ -2,6 +2,8 @@ import { Input, Telegraf } from 'telegraf';
 import OpenAI from 'openai';
 import { mergeImages } from './helpers/mergeImages.js';
 import { drawCards, escapeForPrompt } from './helpers/utils.js';
+import cors from 'cors'
+import express from 'express'
 import deckJson from './deck.json' with { type: 'json' }
 
 import 'dotenv/config'
@@ -124,7 +126,7 @@ bot.start((ctx) => {
 
 bot.help((ctx) => ctx.reply('Use /ask <your question> to get a 3-card reading.'));
 
-bot.command('ask', async (ctx) => {
+bot.command('ask', async (ctx) => {  
   const userId = ctx.from.id;
   const raw = ctx.message.text.trim();
   const parts = raw.split(' ');
@@ -170,6 +172,7 @@ bot.command('ask', async (ctx) => {
   await ctx.replyWithPhoto(Input.fromBuffer(drawResultImage), {
     caption: drawText
   })
+  await ctx.reply('Читаю твою долю🔮 Зачекай😉');
 
   // Ask OpenAI for interpretations
   try {
@@ -237,11 +240,30 @@ bot.catch((err, ctx) => {
   console.error(`Bot error for ${ctx.updateType}`, err);
 });
 
-/** Start polling */
-bot.launch().then(() => {
-  console.log('Tarot bot started');
+
+// ===== WEBHOOK SETUP FOR RENDER =====
+const app = express();
+app.use(cors())
+app.use(express.json());
+
+const PORT = process.env.PORT || 3000;
+const webhookPath = `/bot${botToken}`;
+const webhookUrl = process.env.RENDER_EXTERNAL_URL + webhookPath || `http://localhost:3000${webhookPath}`;
+
+// Set the webhook URL in Telegram
+await bot.telegram.setWebhook(webhookUrl);
+
+// Route to receive updates from Telegram
+app.post(webhookPath, async (req, res) => {
+  try {    
+    await bot.handleUpdate(req.body);
+    res.sendStatus(200);
+  } catch (err) {
+    console.error('Error handling update', err);
+    res.sendStatus(500);
+  }
 });
 
-// Graceful shutdown
-process.once('SIGINT', () => bot.stop('SIGINT'));
-process.once('SIGTERM', () => bot.stop('SIGTERM'));
+app.listen(PORT, () => {
+  console.log(`Server listening on port ${PORT}, webhook URL: ${webhookUrl}`);
+});
